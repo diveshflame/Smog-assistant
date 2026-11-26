@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-surface: #081425;
+  --color-surface-lowest: #040e1f;
+  --color-surface-low: #111c2d;
+  --color-surface-container: #152031;
+  --color-surface-high: #1f2a3c;
+  --color-surface-highest: #2a3548;
+  --color-on-surface: #d8e3fb;
+  --color-on-surface-variant: #bbcabf;
+  --color-safe-emerald: #10b981;
+  --color-moderate-amber: #f59e0b;
+  --color-severe-ember: #ef4444;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #081425;
+    color: #d8e3fb;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.glass-panel {
+  background: rgba(17, 28, 45, 0.72);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 18px 42px -18px rgba(4, 14, 31, 0.75);
+}
+
+.glass-panel-elevated {
+  background: rgba(21, 32, 49, 0.82);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 24px 54px -20px rgba(4, 14, 31, 0.85);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle horizontal scrollbar for forecast strip */
+.forecast-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+.forecast-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 9999px;
+}
+.forecast-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 9999px;
+}
+.forecast-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

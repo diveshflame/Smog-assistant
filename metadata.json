@@ -1,0 +1,6 @@
+{
+  "name": "CleanAir Companion",
+  "description": "Personalized winter smog and urban air pollution assistant for families and communities with AI-powered low-emission routines and DIY indoor air quality tools.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
